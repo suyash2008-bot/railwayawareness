@@ -1,0 +1,258 @@
+/* ===== External CSS : used by all pages ===== */
+
+/* Universal selector */
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Element selectors */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222222;
+    background-color: #eef2f8;
+}
+
+/* Group selector */
+h1, h2, h3 {
+    font-family: Verdana, Arial, sans-serif;
+    margin: 10px 0;
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    color: #0b3d91;
+    font-size: 24px;
+}
+
+h3 {
+    color: #a33b00;
+    font-size: 19px;
+}
+
+p {
+    margin: 8px 0;
+}
+
+ul, ol {
+    margin: 8px 0;
+}
+
+dt {
+    font-weight: bold;
+    color: #0b3d91;
+}
+
+dd {
+    margin: 0 0 10px 24px;
+}
+
+hr {
+    border: 1px solid #c5cfe0;
+    margin: 18px 0;
+}
+
+table {
+    width: 100%;
+    margin: 12px 0;
+    background-color: white;
+    color: #222222;
+    font-size: 16px;
+}
+
+th {
+    background-color: #0b3d91;
+    color: white;
+}
+
+td {
+    text-align: left;
+}
+
+pre {
+    background-color: #222222;
+    color: #ffe066;
+    padding: 14px;
+    margin: 10px 0;
+    font-family: Consolas, monospace;
+}
+
+button {
+    background-color: #ffcc00;
+    color: #111111;
+    border: 2px solid #111111;
+    padding: 8px 7px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    padding: 8px;
+    border: 1px solid #667799;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+/* ===== ID selectors ===== */
+
+/* position: relative (parent of the absolute badge) */
+#banner {
+    position: relative;
+    background-color: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+/* position: sticky (menu stays at the top while scrolling) */
+#navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    padding: 8px 4px;
+    background-color: #111827;
+}
+
+/* position: fixed (helpline box always visible) */
+#helpline {
+    position: fixed;
+    right: 12px;
+    bottom: 12px;
+    background-color: #c40000;
+    color: white;
+    padding: 8px 14px;
+    border: 2px solid white;
+    font-weight: bold;
+}
+
+#result {
+    background-color: white;
+    border: 2px dashed #0b3d91;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+/* Moving train on the home page */
+/* overflow: hidden hides the part of the train outside the screen */
+#track {
+    overflow: hidden;
+    background-color: #bfe0f7;
+    padding-top: 14px;
+}
+
+#wire {
+    height: 2px;
+    background-color: #333333;
+}
+
+#train {
+    display: block;
+}
+
+#rails {
+    display: block;
+}
+
+/* ===== Class selectors ===== */
+
+/* position: absolute (placed inside #banner) */
+.badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: #ffcc00;
+    color: #111111;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 8px;
+}
+
+/* position: static (normal page flow) */
+.container {
+    position: static;
+    width: 90%;
+    margin: 20px auto;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.card {
+    width: 33%;
+    background-color: white;
+    border: 2px solid #0b3d91;
+    padding: 15px;
+    text-align: center;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #c5cfe0;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.question {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    background-color: white;
+    border: 1px solid #c5cfe0;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+.center {
+    text-align: center;
+}
+
+.correct {
+    color: green;
+    font-weight: bold;
+}
+
+.wrong {
+    color: #c40000;
+    font-weight: bold;
+}
+
+/* !important has the highest CSS priority */
+.warning {
+    color: #c40000 !important;
+    background-color: #fff3b0;
+    border: 2px solid #c40000;
+    padding: 10px;
+    margin: 12px 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    font-style: italic;
+    padding: 20px 10px 70px 10px;
+}
+
+.footer a {
+    color: #ffcc00;
+    text-decoration: underline;
+}

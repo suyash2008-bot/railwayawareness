@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Awareness Quiz - Railway Safety Awareness</title>
+    <base target="_self">
+    <link rel="stylesheet" href="style.css">
+    <!-- Internal CSS (only for the quiz page) -->
+    <style>
+        .question b {
+            color: #0b3d91;
+        }
+    </style>
+    <script src="script.js"></script>
+    <script src="quiz.js"></script>
+</head>
+<body>
+
+    <!-- Banner -->
+    <div id="banner">
+        <span class="badge">Helpline: 139</span>
+        <h1>Railway Safety Awareness</h1>
+        <p><i>Test your railway safety knowledge</i></p>
+    </div>
+
+    <!-- Navigation buttons: JavaScript opens each page -->
+    <div id="navbar">
+        <button type="button" onclick="openPage('index.html')">Home</button>
+        <button type="button" onclick="openPage('rules.html')">Rules</button>
+        <button type="button" onclick="openPage('guidelines.html')">Guidelines</button>
+        <button type="button" onclick="openPage('signs.html')">Signs</button>
+        <button type="button" onclick="openPage('quiz.html')">Quiz</button>
+    </div>
+
+    <noscript>
+        <p class="warning">JavaScript is off. Use these links:
+            <a href="index.html">Home</a> |
+            <a href="rules.html">Rules</a> |
+            <a href="guidelines.html">Guidelines</a> |
+            <a href="signs.html">Signs</a> |
+            <a href="quiz.html">Quiz</a>
+        </p>
+    </noscript>
+
+    <div class="container">
+
+        <h2>Safety Awareness Quiz</h2>
+        <p>Answer all <b>10 questions</b>, then press <b>Submit Quiz</b>.</p>
+
+        <form action="#" method="get" onsubmit="checkQuiz(); return false;">
+            <p><label for="player">Your Name:</label>
+            <input type="text" id="player" name="player" placeholder="Letters only" required></p>
+
+            <div class="question">
+                <b>1. Where should you stand while waiting for a train?</b>
+                <label for="q1a"><input type="radio" id="q1a" name="q1" value="a" required> At the platform edge</label>
+                <label for="q1b"><input type="radio" id="q1b" name="q1" value="b"> Behind the yellow line</label>
+                <label for="q1c"><input type="radio" id="q1c" name="q1" value="c"> On the track</label>
+                <span id="msg1"></span>
+            </div>
+
+            <div class="question">
+                <b>2. How should you go to another platform?</b>
+                <label for="q2a"><input type="radio" id="q2a" name="q2" value="a" required> Cross the track</label>
+                <label for="q2b"><input type="radio" id="q2b" name="q2" value="b"> Jump across</label>
+                <label for="q2c"><input type="radio" id="q2c" name="q2" value="c"> Use the foot over bridge</label>
+                <span id="msg2"></span>
+            </div>
+
+            <div class="question">
+                <b>3. When should you get down from a train?</b>
+                <label for="q3a"><input type="radio" id="q3a" name="q3" value="a" required> After it stops completely</label>
+                <label for="q3b"><input type="radio" id="q3b" name="q3" value="b"> While it is slowing</label>
+                <label for="q3c"><input type="radio" id="q3c" name="q3" value="c"> While it is starting</label>
+                <span id="msg3"></span>
+            </div>
+
+            <div class="question">
+                <b>4. Which is the railway helpline number?</b>
+                <label for="q4a"><input type="radio" id="q4a" name="q4" value="a" required> 100</label>
+                <label for="q4b"><input type="radio" id="q4b" name="q4" value="b"> 139</label>
+                <label for="q4c"><input type="radio" id="q4c" name="q4" value="c"> 101</label>
+                <span id="msg4"></span>
+            </div>
+
+            <div class="question">
+                <b>5. When can you pull the alarm chain?</b>
+                <label for="q5a"><input type="radio" id="q5a" name="q5" value="a" required> To get down near home</label>
+                <label for="q5b"><input type="radio" id="q5b" name="q5" value="b"> For fun</label>
+                <label for="q5c"><input type="radio" id="q5c" name="q5" value="c"> Only in a real emergency</label>
+                <span id="msg5"></span>
+            </div>
+
+            <div class="question">
+                <b>6. What should you do if you see an unattended bag?</b>
+                <label for="q6a"><input type="radio" id="q6a" name="q6" value="a" required> Do not touch it and inform police or staff</label>
+                <label for="q6b"><input type="radio" id="q6b" name="q6" value="b"> Open it</label>
+                <label for="q6c"><input type="radio" id="q6c" name="q6" value="c"> Take it home</label>
+                <span id="msg6"></span>
+            </div>
+
+            <div class="question">
+                <b>7. Which item is NOT allowed in a train?</b>
+                <label for="q7a"><input type="radio" id="q7a" name="q7" value="a" required> Water bottle</label>
+                <label for="q7b"><input type="radio" id="q7b" name="q7" value="b"> Fire crackers</label>
+                <label for="q7c"><input type="radio" id="q7c" name="q7" value="c"> Books</label>
+                <span id="msg7"></span>
+            </div>
+
+            <div class="question">
+                <b>8. What does the W/L board tell the train driver?</b>
+                <label for="q8a"><input type="radio" id="q8a" name="q8" value="a" required> Stop the engine</label>
+                <label for="q8b"><input type="radio" id="q8b" name="q8" value="b"> Blow the whistle</label>
+                <label for="q8c"><input type="radio" id="q8c" name="q8" value="c"> Increase speed</label>
+                <span id="msg8"></span>
+            </div>
+
+            <div class="question">
+                <b>9. What should you do at a closed level crossing gate?</b>
+                <label for="q9a"><input type="radio" id="q9a" name="q9" value="a" required> Go under it</label>
+                <label for="q9b"><input type="radio" id="q9b" name="q9" value="b"> Go around it</label>
+                <label for="q9c"><input type="radio" id="q9c" name="q9" value="c"> Wait until it opens</label>
+                <span id="msg9"></span>
+            </div>
+
+            <div class="question">
+                <b>10. What does a red circle with a line across it mean?</b>
+                <label for="q10a"><input type="radio" id="q10a" name="q10" value="a" required> Not allowed</label>
+                <label for="q10b"><input type="radio" id="q10b" name="q10" value="b"> First aid</label>
+                <label for="q10c"><input type="radio" id="q10c" name="q10" value="c"> Information</label>
+                <span id="msg10"></span>
+            </div>
+
+            <p class="center">
+                <button type="submit">Submit Quiz</button>
+                <button type="reset" onclick="clearQuiz()">Try Again</button>
+            </p>
+        </form>
+
+        <div id="result">Your result will appear here.</div>
+
+    </div>
+
+    <div id="helpline">Emergency: 139 / 112</div>
+
+    <div class="footer">
+        <p>Student project on Railway Safety Awareness. Not an official railway website.</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </div>
+
+</body>
+</html>

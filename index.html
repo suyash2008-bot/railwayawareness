@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Railway Safety Awareness</title>
+    <base target="_self">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- Banner -->
+    <div id="banner">
+        <span class="badge">Helpline: 139</span>
+        <h1>Railway Safety Awareness</h1>
+        <p><i>Stay Alert, Stay Safe, Travel Happy</i></p>
+    </div>
+
+    <!-- Navigation buttons: JavaScript opens each page -->
+    <div id="navbar">
+        <button type="button" onclick="openPage('index.html')">Home</button>
+        <button type="button" onclick="openPage('rules.html')">Rules</button>
+        <button type="button" onclick="openPage('guidelines.html')">Guidelines</button>
+        <button type="button" onclick="openPage('signs.html')">Signs</button>
+        <button type="button" onclick="openPage('quiz.html')">Quiz</button>
+    </div>
+
+    <noscript>
+        <p class="warning">JavaScript is off. Use these links:
+            <a href="index.html">Home</a> |
+            <a href="rules.html">Rules</a> |
+            <a href="guidelines.html">Guidelines</a> |
+            <a href="signs.html">Signs</a> |
+            <a href="quiz.html">Quiz</a>
+        </p>
+    </noscript>
+
+    <!-- Moving train (moved by JavaScript in script.js) -->
+    <div id="track">
+        <div id="wire"></div>
+        <img id="train" src="images/train.png" alt="Moving train" width="2290" height="110">
+        <img id="rails" src="images/rails.png" alt="Railway track" width="100%" height="16">
+    </div>
+
+    <div class="container">
+
+        <h2>Welcome, Passenger!</h2>
+        <p id="today" class="center"></p>
+        <p>Railways carry <strong>millions of people</strong> every day. Many accidents happen
+        because of <mark>carelessness</mark>. This website helps you learn the safety rules,
+        passenger guidelines and railway signs, and then test yourself with a quiz.</p>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Safety Rules</h3>
+                <p>Rules for platforms, tracks and trains.</p>
+                <button type="button" onclick="openPage('rules.html')">Read Rules</button>
+            </div>
+            <div class="card">
+                <h3>Guidelines</h3>
+                <p>What to do before, during and after travel.</p>
+                <button type="button" onclick="openPage('guidelines.html')">View Guidelines</button>
+            </div>
+            <div class="card">
+                <h3>Signs</h3>
+                <p>Understand important railway signs.</p>
+                <button type="button" onclick="openPage('signs.html')">See Signs</button>
+            </div>
+        </div>
+
+        <p class="warning">Never cross the railway track. Always use the foot over bridge or subway.</p>
+
+        <div class="box center">
+            <h3>Are you a safe passenger?</h3>
+            <button type="button" onclick="openPage('quiz.html')">Start the Quiz</button>
+        </div>
+
+        <h2>Important Numbers</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>Number</th>
+                <th>Use</th>
+            </tr>
+            <tr>
+                <td><b>139</b></td>
+                <td>Rail Madad helpline: security, medical help, complaints and enquiry</td>
+            </tr>
+            <tr>
+                <td><b>112</b></td>
+                <td>National emergency number</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <div id="helpline">Emergency: 139 / 112</div>
+
+    <div class="footer">
+        <p>Student project on Railway Safety Awareness. Not an official railway website.</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </div>
+
+</body>
+</html>

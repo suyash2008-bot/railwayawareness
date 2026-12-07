@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Railway Signs - Railway Safety Awareness</title>
+    <base target="_self">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- Banner -->
+    <div id="banner">
+        <span class="badge">Helpline: 139</span>
+        <h1>Railway Safety Awareness</h1>
+        <p><i>Know the signs, avoid the danger</i></p>
+    </div>
+
+    <!-- Navigation buttons: JavaScript opens each page -->
+    <div id="navbar">
+        <button type="button" onclick="openPage('index.html')">Home</button>
+        <button type="button" onclick="openPage('rules.html')">Rules</button>
+        <button type="button" onclick="openPage('guidelines.html')">Guidelines</button>
+        <button type="button" onclick="openPage('signs.html')">Signs</button>
+        <button type="button" onclick="openPage('quiz.html')">Quiz</button>
+    </div>
+
+    <noscript>
+        <p class="warning">JavaScript is off. Use these links:
+            <a href="index.html">Home</a> |
+            <a href="rules.html">Rules</a> |
+            <a href="guidelines.html">Guidelines</a> |
+            <a href="signs.html">Signs</a> |
+            <a href="quiz.html">Quiz</a>
+        </p>
+    </noscript>
+
+    <div class="container">
+
+        <h2>Important Safety Signs</h2>
+        <p><i>These pictures are simple illustrations made for learning.</i></p>
+        <table border="1" cellpadding="10" cellspacing="4">
+            <tr>
+                <td class="center" width="50%">
+                    <img src="images/no_smoking.png" alt="No Smoking sign" width="130" height="130">
+                    <h3>No Smoking</h3>
+                    <p>Smoking is banned in trains and station premises.</p>
+                </td>
+                <td class="center" width="50%">
+                    <img src="images/no_crossing.png" alt="Do Not Cross Tracks sign" width="130" height="130">
+                    <h3>Do Not Cross Tracks</h3>
+                    <p>Use the foot over bridge or subway.</p>
+                </td>
+            </tr>
+            <tr>
+                <td class="center" width="50%">
+                    <img src="images/no_fire.png" alt="No Flammable Items sign" width="130" height="130">
+                    <h3>No Flammable Items</h3>
+                    <p>Do not carry crackers, petrol or gas cylinders.</p>
+                </td>
+                <td class="center" width="50%">
+                    <img src="images/high_voltage.png" alt="High Voltage Danger sign" width="130" height="130">
+                    <h3>High Voltage Danger</h3>
+                    <p>Overhead wires carry very high voltage. Stay away.</p>
+                </td>
+            </tr>
+            <tr>
+                <td class="center" width="50%">
+                    <img src="images/footbridge.png" alt="Foot Over Bridge sign" width="130" height="130">
+                    <h3>Foot Over Bridge</h3>
+                    <p>The safe way to reach another platform.</p>
+                </td>
+                <td class="center" width="50%">
+                    <img src="images/yellow_line.png" alt="Stay Behind Yellow Line sign" width="130" height="130">
+                    <h3>Stay Behind Yellow Line</h3>
+                    <p>Wait behind the line until the train stops.</p>
+                </td>
+            </tr>
+            <tr>
+                <td class="center" width="50%">
+                    <img src="images/whistle.png" alt="Whistle Board (W/L) sign" width="130" height="130">
+                    <h3>Whistle Board (W/L)</h3>
+                    <p>Tells the driver to blow the horn before a level crossing.</p>
+                </td>
+                <td class="center" width="50%">
+                    <img src="images/first_aid.png" alt="First Aid sign" width="130" height="130">
+                    <h3>First Aid</h3>
+                    <p>Medical help is available here.</p>
+                </td>
+            </tr>
+        </table>
+
+        <h2>Meaning of Colours and Shapes</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>Style</th>
+                <th>Meaning</th>
+            </tr>
+            <tr>
+                <td style="color: red; font-weight: bold;">Red circle</td>
+                <td>Not allowed</td>
+            </tr>
+            <tr>
+                <td style="background-color: yellow; font-weight: bold;">Yellow triangle</td>
+                <td>Warning</td>
+            </tr>
+            <tr>
+                <td style="color: blue; font-weight: bold;">Blue board</td>
+                <td>Information or direction</td>
+            </tr>
+            <tr>
+                <td style="color: green; font-weight: bold;">Green board</td>
+                <td>Safety and first aid</td>
+            </tr>
+        </table>
+
+        <p class="center">
+            <button type="button" onclick="openPage('quiz.html')">Next: Take the Quiz</button>
+        </p>
+
+    </div>
+
+    <div id="helpline">Emergency: 139 / 112</div>
+
+    <div class="footer">
+        <p>Student project on Railway Safety Awareness. Not an official railway website.</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </div>
+
+</body>
+</html>

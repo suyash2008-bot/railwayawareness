@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Passenger Guidelines - Railway Safety Awareness</title>
+    <base target="_self">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <!-- Banner -->
+    <div id="banner">
+        <span class="badge">Helpline: 139</span>
+        <h1>Railway Safety Awareness</h1>
+        <p><i>A responsible passenger is a safe passenger</i></p>
+    </div>
+
+    <!-- Navigation buttons: JavaScript opens each page -->
+    <div id="navbar">
+        <button type="button" onclick="openPage('index.html')">Home</button>
+        <button type="button" onclick="openPage('rules.html')">Rules</button>
+        <button type="button" onclick="openPage('guidelines.html')">Guidelines</button>
+        <button type="button" onclick="openPage('signs.html')">Signs</button>
+        <button type="button" onclick="openPage('quiz.html')">Quiz</button>
+    </div>
+
+    <noscript>
+        <p class="warning">JavaScript is off. Use these links:
+            <a href="index.html">Home</a> |
+            <a href="rules.html">Rules</a> |
+            <a href="guidelines.html">Guidelines</a> |
+            <a href="signs.html">Signs</a> |
+            <a href="quiz.html">Quiz</a>
+        </p>
+    </noscript>
+
+    <div class="container">
+
+        <h2>Before the Journey</h2>
+        <ul>
+            <li>Carry a valid ticket and an identity proof.</li>
+            <li>Reach the station early to avoid rushing.</li>
+            <li>Check the train number, platform and coach position.</li>
+            <li>Pack light and lock your luggage.</li>
+        </ul>
+
+        <h2>During the Journey</h2>
+        <ul>
+            <li>Keep your valuables with you and watch your luggage.</li>
+            <li>Do not accept food or drinks from strangers.</li>
+            <li>Keep the coach clean and use dustbins.</li>
+            <li>Report any unattended bag. <mark>Do not touch it.</mark></li>
+        </ul>
+
+        <h2>After the Journey</h2>
+        <ul>
+            <li>Get down only after the train stops completely.</li>
+            <li>Check your seat so that nothing is left behind.</li>
+            <li>Leave the station through the proper exit.</li>
+        </ul>
+
+        <hr>
+
+        <h2>In Case of Emergency</h2>
+        <dl>
+            <dt>Fire</dt>
+            <dd>Stay calm, alert others, inform the staff and move to a safe coach.</dd>
+            <dt>Medical Problem</dt>
+            <dd>Tell the TTE (ticket examiner) or call <b>139</b>.</dd>
+            <dt>Theft or Harassment</dt>
+            <dd>Contact the Railway Protection Force (RPF) or call <b>139</b>.</dd>
+            <dt>Someone on the Track</dt>
+            <dd>Do not jump down. Inform the station staff immediately.</dd>
+        </dl>
+
+        <h3>Quick Reminder</h3>
+<pre>
+  STOP    before you reach the track
+  LOOK    both sides
+  LISTEN  for the train horn
+  GO      only when it is safe
+</pre>
+        <p>Short message format: <code>Train Number - Coach - Seat - Problem</code></p>
+        <p>Example: <tt>00000 - S0 - 00 - Medical help needed</tt></p>
+        <p>Golden rule: Safety<sup>1st</sup>, hurry<sub>last</sub>.</p>
+
+        <h3>Send Your Safety Suggestion</h3>
+        <div class="box">
+            <form action="#" method="get" onsubmit="sendSuggestion(); return false;">
+                <p><label for="sname">Your Name:</label><br>
+                <input type="text" id="sname" name="sname" placeholder="Enter your name" required></p>
+
+                <p><label for="topic">Topic:</label><br>
+                <select id="topic" name="topic" required>
+                    <option value="">-- Select --</option>
+                    <option value="Platform Safety">Platform Safety</option>
+                    <option value="Train Safety">Train Safety</option>
+                    <option value="Cleanliness">Cleanliness</option>
+                </select></p>
+
+                <p><label for="msg">Suggestion:</label><br>
+                <textarea id="msg" name="msg" placeholder="Write here" required></textarea></p>
+
+                <button type="submit">Submit</button>
+            </form>
+            <p id="thanks" class="correct"></p>
+            <p><i>Demo form only: nothing is saved or sent to the railways.</i></p>
+        </div>
+
+        <p class="center">
+            <button type="button" onclick="openPage('signs.html')">Next: Signs</button>
+        </p>
+
+    </div>
+
+    <div id="helpline">Emergency: 139 / 112</div>
+
+    <div class="footer">
+        <p>Student project on Railway Safety Awareness. Not an official railway website.</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </div>
+
+</body>
+</html>
